@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <main>
+        <div class="game-data">
+            <h2 id="player-name" class="left">STRANGER</h2>
+            <button id="wins">0</button>
+            <h2>TIES</h2>
+            <button id="ties">0</button>
+            <h2 id="computer-win">COMPUTER</h2>
+            <button id="loses">0</button>
+            
+        </div>
+            <h2>SELECT YOUR MOVE</h2>
+        <div class='game-controller'>
+            <button id="rock">✊</button>
+            <button id="paper">🖐️</button>
+            <button id="scissors">✌️</button>
+        </div>
+
+        <div class="computer">
+            <h2>COMPUTER MOVE</h2>
+            <button id="computer-result"></button>
+        </div>
+            <h2 id="player-result">RESULT</h2>
+        <div class="game-result">
+            <button id="reset-score">Reset Score</button>
+            <button id="reset-player">New Player</button>
+        </div>
+
+        <div class="player-input">
+            <input type="text" id="player-name-input" placeholder="Enter your name">
+            <button id="submit">Submit</button>
+        </div>
+    </main>
+
+    <script src="script/script.js"></script>
+</body>
+</html>

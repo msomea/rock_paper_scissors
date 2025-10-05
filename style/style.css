@@ -1,0 +1,96 @@
+/* General Style */
+body {
+    background-color: rgb(44, 44, 65);
+}
+
+main {
+    display: grid;
+    place-items: center;
+    align-items: center;
+    color: white;
+    
+}
+
+.game-data {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    min-width: 80%;
+    border: 1px solid saddlebrown;
+    border-radius: 20px;
+}
+
+.game-controller {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+}
+
+.computer {
+    display: grid;
+    place-items: center;
+    align-items: center;
+}
+
+.game-result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    border-radius: 20px;
+}
+.game-result button {
+    margin: 10px;
+}
+#rock, #paper, #scissors, #computer-result {
+    font-size: 50px;
+    margin: 20px;
+    background-color: transparent;
+    border: 5px solid saddlebrown;
+    border-radius: 200px;
+    height: 100px;
+    width: 100px;
+    cursor: pointer;
+    transition: background-color 0.5s ease-in-out;
+
+}
+
+#rock:hover, #paper:hover, #scissors:hover {
+    background-color: azure;
+}
+
+
+#wins, #ties, #loses {
+    background-color: transparent;
+    border: 1px solid saddlebrown;
+    border-radius: 10px;
+    height: 40px;
+    width: 40px;
+    color: white;
+    margin: 5px;
+}
+
+#reset-score, #reset-player, #submit {
+    background-color: transparent;
+    color: white;
+    border: 1px solid saddlebrown;
+    border-radius: 10px;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    transition: background-color 0.5s ease-in-out;
+
+}
+
+#reset:hover, #submit:hover, #reset-score:hover, #reset-player:hover {
+    color: black;
+    background-color: azure;
+}
+
+#player-name-input {
+    height: 30px;
+    border: 1px solid saddlebrown;
+    border-radius: 10px;
+}
